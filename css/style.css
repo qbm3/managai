@@ -11,12 +11,13 @@
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--nav) - 40px)}
 html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
 body{margin:0;background:#fff;color:var(--ink);font:400 16px/24px var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3,h4,p,ul,blockquote{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3,h4,p,ul,blockquote{margin:0;padding:0}
+h1,h2,h3{word-spacing:-.07em}p{word-spacing:-.03em}ul{list-style:none}
 img,svg{display:block;max-width:100%}img{height:auto}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
 .defs{position:absolute}.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px;border-radius:8px}.skip:focus{left:8px}
-h2{font-size:54px;line-height:60px;font-weight:600;letter-spacing:-.026em}
+h2{font-size:54px;line-height:60px;font-weight:640;letter-spacing:-.022em}
 h2.h38{font-size:38px;line-height:48px;letter-spacing:-.028em}
 .split__copy p,.who__copy p,.contact__l>p{color:var(--grey)}
 
@@ -66,7 +67,7 @@ h2.h38{font-size:38px;line-height:48px;letter-spacing:-.028em}
 .hero__bg{position:absolute;inset:0 0 auto;height:910px;overflow:hidden;z-index:-1}
 .hero__bg img{position:absolute;left:50%;top:-220px;width:max(1600px,112vw);max-width:none;height:1130px;object-fit:cover;transform:translateX(-50%)}
 .hero__copy{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 24px}
-h1{max-width:1090px;font-size:54px;line-height:68px;font-weight:700;letter-spacing:-.032em;text-wrap:balance}
+h1{max-width:1090px;font-size:54px;line-height:68px;font-weight:700;letter-spacing:-.024em;text-wrap:balance}
 .hero__copy p{max-width:880px;margin:16px 0 40px;font-size:22px;line-height:34px;color:var(--grey);text-wrap:pretty}
 .window{position:relative;width:min(1280px,calc(100% - 160px));margin:120px auto 0;border-radius:10px;background:#fff;box-shadow:0 0 1px rgba(130,142,153,.3),0 16px 40px rgba(130,142,153,.2);overflow:hidden}
 .window__svg{width:100%;font-family:var(--sans);user-select:none;-webkit-user-select:none}
@@ -85,7 +86,7 @@ h1{max-width:1090px;font-size:54px;line-height:68px;font-weight:700;letter-spaci
 .feat__front{position:absolute;inset:0;padding:23px}
 .feat__ic{display:grid;place-items:center;width:54px;height:54px;margin-bottom:48px;border-radius:50%;background:var(--blue);color:#fff}
 .feat h3{min-height:70px;font-size:28px;line-height:35px;font-weight:600;letter-spacing:-.012em}
-.feat p{max-width:240px;margin-top:12px;color:var(--slate)}
+.feat p{max-width:230px;margin-top:12px;color:var(--slate)}
 .feat__open{position:absolute;right:19px;bottom:19px;padding:0 16px;font-size:14px;font-weight:500;letter-spacing:0}
 .feat__back{position:absolute;inset:9px;padding:78px 32px 0 33px;border-radius:22px;background:var(--ink);color:#fff;clip-path:inset(calc(100% - 50px) 10px 10px calc(100% - 115px) round 8px);visibility:hidden;transition:clip-path .5s var(--out),visibility 0s .5s}
 .feat__back p{max-width:none;margin-top:16px;color:#fff}
@@ -197,8 +198,8 @@ h1{max-width:1090px;font-size:54px;line-height:68px;font-weight:700;letter-spaci
 .memo__top h2{font-size:24px;line-height:24px;font-weight:500;letter-spacing:0;color:#000}
 .memo__top span{height:40px;padding:0 16px;border-radius:99px;background:var(--blue);color:#fff;font-size:14px;line-height:40px;font-weight:500;white-space:nowrap}
 .memo__text{margin-top:32px;color:var(--grey)}.memo__text p+p{margin-top:24px}
-.memo__sign{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:72px}
-.memo__sig{width:167px;overflow:visible;transform:translateY(-14px);margin-right:8px}
+.memo__sign{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:100px}
+.memo__sig{width:167px;overflow:visible;transform:translateY(-6px);margin-right:8px}
 .memo__face{flex:none;width:60px;height:60px;border-radius:50%;overflow:hidden;position:relative}
 .memo__face img{position:absolute;left:-8px;top:-2px;width:80px;max-width:none}
 .memo__sign strong{display:block;font-weight:600;line-height:20px}.memo__sign p span{display:block;margin-top:4px;font-size:14px;line-height:18px;color:var(--grey)}
